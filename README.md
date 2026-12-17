@@ -2,7 +2,7 @@
 
 Remove backgrounds from photos, refine a cutout by hand and export a batch in one go. Clear Background is a free browser editor available in English and Bulgarian. No account is required.
 
-**[Preview Clear Background](https://clear-background.online)** · Domain setup in progress
+**[Preview Clear Background](https://clear-background.online)** · Feel free to use
 
 ![The editor showing a clock before and after background removal](docs/preview/editor.png)
 
